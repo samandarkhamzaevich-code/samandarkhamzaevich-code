@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hey there! 👋
 
-<!--
-**samandarkhamzaevich-code/samandarkhamzaevich-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is **Samandar Ashurov**, a 2nd-year Data Science student at **Inha University in Tashkent**.
 
-Here are some ideas to get you started:
+I love diving deep into analytics — spotting edge cases, cross-checking data, finding flaws, and polishing systems until they work cleanly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If something has messy data or hidden bottlenecks, chances are I'll audit it and optimize it.
+
+My main tech stack includes **Python** (Pandas, data pipelines), **SQL / MySQL**, **Ollama**, and **Docker**.  
+My favorite tools are **Claude Code** and **VS Code**.
+
+**What I'm into:**
+- 🔍 Data validation, anomaly hunting & metric cross-checking
+- 🤖 Local LLMs, automation scripts & data engineering workflows
+- 🎮 Competitive strategy games, chess & lifting weights
+- Somsa with diet Coke
